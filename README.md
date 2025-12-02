@@ -9,14 +9,6 @@ The primary goals for these test projects are:
 
 ---
 
-## Display Compatibility
-
-Some of the test codes are written specifically for Waveshare displays (for example, the Waveshare 2.8B LCD). If you are using a different display or board, you may need to adjust the driver or configuration.
-
-Example: Waveshare target
-- The [waveshare_2.8B] folder contains sketches for the Waveshare ESP32 S3 2.8" LCD. For more details, see the Waveshare product wiki.
-
----
 
 ## ESP32 BLE WiFi Provisioning (wifi_ble2)
 
@@ -107,14 +99,6 @@ Recommendations for production:
 
 ---
 
-## Other Test Subfolders
-- `ESP32_TEST_ili9341` — Example code for the ILI9341 TFT display.
-- `Test_codes/waveshare_2.8B` — Display driver + demo code for Waveshare 2.8"  (non-touch).
-- `audioiot`, `dronebot_inmp`, `voice_display`, etc. — Experiment directories each contain READMEs and example sketches.
-
-If your test uses a specific display model (e.g. Waveshare 2.8B), check individual folder READMEs for compatibility notes and setup instructions.
-
----
 
 ## Contributing
 - Fork the repo and open a PR for suggested improvements or bug fixes.
